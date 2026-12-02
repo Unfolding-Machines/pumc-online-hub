@@ -15,6 +15,8 @@ Each item in an entity's media is one of four kinds. The kind decides how it ope
 *   **Map:** A place to move around in. It opens in the Image Editor with tokens, a grid and a ruler.
 *   **PDF:** A whole document, such as a rulebook, a sourcebook or an adventure. It opens in the [PDF Reader](pdf-reader.md).
 
+**The kind also matters to the [AI Assistant](ai-assistant.md).** When the AI plays by the rules (for example Instruct with **Use mechanics**, or Interpret on a roll), it reads a character's **sheets** for their stats and what you filled in. A portrait or cover tells it what someone or something looks like. So a character sheet added as an image or a map is not read as a sheet: set it to **Sheet** with **Use as sheet**, and the AI knows where to find the character's numbers.
+
 An entity can hold up to 20 items. The first image is its **portrait** (for characters) or its **cover** (for locations and documents), the picture shown wherever the entity appears.
 
 ---

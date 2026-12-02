@@ -42,6 +42,8 @@ theme:
 
 extra_css:
   - stylesheets/custom.css
+extra_javascript:
+  - javascripts/nav.js
 nav:
   - Start Here:
     - Welcome: index.md

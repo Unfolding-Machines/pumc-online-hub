@@ -9,10 +9,11 @@
   This is the official knowledge base and support manual for <b>PUM Companion</b> and <b>PUM Lite</b>—the ultimate apps to play Solo RPG with the Plot Unfolding Machine. Here you’ll find everything you need to master the app with tabletop RPG setup, storytelling, and journaling, whether you’re a curious beginner or a seasoned solo adventurer.
 </div>
 
-<div style="margin: 1.5em 0; text-align: center;">
-  <a href="rules-core-loop/" class="md-button md-button--primary" style="font-weight: bold; margin-right: 10px;">📖 PUM Quick Rules (Free)</a>
-  <a href="pum-lite/" class="md-button" style="margin-right: 10px;">📱 PUM Lite (Free App)</a>
+<div class="pum-start-buttons">
+  <a href="rules-core-loop/" class="md-button md-button--primary">📖 PUM Quick Rules (Free)</a>
+  <a href="pum-lite/" class="md-button">📱 PUM Lite (Free App)</a>
   <a href="pum-companion/" class="md-button">💎 PUM Companion (Full App)</a>
+  <a href="pum-lite-vs-companion/" class="md-button">⚖️ Lite vs Companion</a>
 </div>
 
 <div style="padding-top: 1.5em; text-align: center;">
