@@ -31,7 +31,6 @@ theme:
   features:
     - content.code.copy
     - content.tabs
-    - navigation.tabs
     - navigation.sections
     - navigation.top
     - toc.integrate
