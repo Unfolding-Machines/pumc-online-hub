@@ -1,6 +1,6 @@
 # PUM Companion
 
-**PUM Companion** is a digital app and story system for journaling and playing your own adventures—solo or with friends, frequently along a tabletop RPG system of your choice. PUM blends improvisational storytelling, random prompts, and RPG mechanics for a unique story every time.
+**PUM Companion** is a digital app and story system for journaling and playing your own adventures—solo or with friends, frequently along a tabletop RPG system of your choice. PUM blends improvisational storytelling, plot beats, and RPG mechanics for a unique story every time.
 
 <p align="center">
   <img src="/pumc-online-hub/assets/screenshots/pumc-animated.gif" alt="PUMC Animated Demo" width="60%" style="border-radius: 12px; box-shadow: 0 2px 8px rgba(110,80,60,0.07); margin: 1.5em 0;" />
@@ -11,7 +11,7 @@
 ## Key Features
 
 - **Solo and GM-less Play:** Designed for solo adventurers and groups without a game master
-- **Random Prompts & Oracles:** Get inspiration, resolve questions, and add twists with a tap
+- **Plot Beats & Oracles:** Get inspiration with Plot Pushes, bend your ideas with Plot Nudges, and resolve questions with a tap
 - **Plot Track & Nodes:** Visualize your story’s structure and manage key events, mysteries, and discoveries
 - **Log Panel:** Chronicle every event, twist, and outcome in a living journal
 - **Entities Overview:** Manage all your characters, NPCs, and important items

@@ -9,7 +9,7 @@ There are three main types of entities:
 |                | **Characters**                                   | **Locations**                                   | **Compendium**                                   |
 |----------------|--------------------------------------------------|-------------------------------------------------|--------------------------------------------------|
 | **Description** | Actors in your story, both protagonists and not | Places and maps where events occur           | Collections of items, lore, rulesets, sheets, and documents in general  |
-| **Is Plot Node?** | Yes, Random Prompts invoke characters                | Yes, Random Prompts invoke locations                     | No, used for personal reference and lookup only                |
+| **Is Plot Node?** | Yes, Plot Pushes invoke them as key characters       | Yes, Plot Pushes invoke them as notable places           | No, used for personal reference and lookup only                |
 | **Exclusive Actions** | Can be used as "Speakers" for dialogue. PDFs extract single-page sheets. | PDFs extract single-page sheets.    | PDFs are loaded in their entirety, to allow using entire books and the PDF reader (see [PDF Reader Page](pdf-reader.md)). |
 
 
@@ -63,7 +63,7 @@ Entities in the list view can be dragged using the extreme-right handle to rearr
 
 - **Open entity**: Opens the entity details view by clicking the portrait image or the open sheet icon.
 - **Speak as character** (characters only): Switches the composer to speak as this character.
-- **Activate/Deactive node** (characters and locations only): Toggles whether this entity appears in Random Prompts and other plot-related features.
+- **Activate/Deactive node** (characters and locations only): Toggles whether Plot Pushes (formerly Random Prompts) and other plot-related features can bring this entity into the story.
 - **Add to Initiative** (when tracker visible, characters only): Adds this character to the initiative tracker for turn order management.
 
 #### Menu Context Actions
@@ -73,7 +73,7 @@ Entities in the list view can be dragged using the extreme-right handle to rearr
 - **Pin viewer**: Pins the main image of the entity as a floating overlay for quick access.
 - **Export as PDF**: Exports the entity details as a PDF document for printing or sharing.
 - **Create template**: Saves the current entity as a template for easy reuse when creating new entities.
-- **Disable node**: Prevents this entity from appearing in Random Prompts, Random draws, and other plot-related features.
+- **Disable node**: Prevents Plot Pushes, random draws, and other plot-related features from bringing this entity into the story.
 - **Delete entity**: Permanently removes this entity from your game. Use with caution!
 
 ### Initiative Tracker
@@ -134,76 +134,7 @@ In this view you can configure the opened entity's details, including name, desc
 ### Tags
 Tags are keywords that help you categorize and filter entities. You can add multiple tags to an entity to make it easier to find later from different areas of the app. The autocomplete field will suggest existing tags as you type.
 
-### Add image/sheet
-You can add multiple images or sheets to an entity. Click the "Add Image/Sheet" button to upload images from your device. The first image will be used as the main portrait for the entity.
+### Media and Journals
 
-The images in an entity can serve double purpose:
+Each entity has a gallery of **media** (portraits and covers, images, sheets, maps and PDFs) and one or more **journal** tabs for written notes. Adding, changing and organizing them is explained in [Entity Media](entity-media.md). For character sheets in particular, see [Character Sheets from PDFs](character-sheets.md).
 
-- For Portraits and visual representation of the entity
-- For Sheets that contain important information about the entity
-- For Maps that can be referenced during gameplay
-- For Visual Note-Taking within the entity context
-
-**Secret tip**: Press and hold the "Add Image/Sheet" button to paste an image from your clipboard into the entity.
-
-To learn more about using sheets and images, visit the [Entity Image Editor](entity-image-editor.md) page.
-
-### Manage images/sheets
-
-Opening the context menu on images offers several actions:
-
-![entity-sheet-context](assets/screenshots/entity-sheet-context.png)
-
-- **Send to log**: Mentions the image in the journal log as a new entry. If cinematic mode is enabled, this will also show it on full screen overlay. Important: the image in the log will be a copy, further edits will only affect the image in the log entry if done there. Editing the image in the entity will not update the log entry.
-- **Fullscreen edit**: Opens the image in the Image Editor (see [Entity Image Editor](entity-image-editor.md) for more details).
-- **Pin viewer**: Pins the image as a floating overlay for quick access.
-- **Create template**: Saves the current image as a template for easy reuse when adding new images or sheets to entities.
-- **Set as portrait**: Sets this image as the main portrait for the entity.
-- **Duplicate image**: Creates a copy of this image within the entity.
-- **Download image**: Saves the image to your device.
-- **Paste image**: Pastes an image from your clipboard into the entity.
-- **Delete image**: Permanently removes this image from the entity.
-
-#### Pinned Floating Images
-
-![pinned-images](assets/screenshots/pinned-images.png)
-
-Pinned images appear as floating overlays that can be moved around the screen for quick reference during gameplay. You can pin multiple images at once, and they will stack neatly on the side of the screen, and you can move them around as needed.
-
-- **Close pinned image**: Click the "X" button on the pinned image to close it.
-- **Drag to move**: Click and drag the pinned image to reposition it on the screen.
-- **Drag handle to resize**: Use the bottom-right corner handle to resize the pinned image.
-- **Go to entity**: Click the image itself to open the entity details view where the image is located.
-- **Click the image**: Opens the image in fullscreen mode for better viewing.
-
-### Add from PDF (Characters and Locations)
-
-Entities and locations allow adding image sheets from a PDF file. After selecting a PDF, a popup to help the user choose and preview the pages will appear.
-
-![entity-pdf-sheet](assets/screenshots/entity-pdf-sheet.png)
-
-### Add PDF (Compendiums only)
-
-For compendium entities, you can add an entire PDF document to serve as the main content of the compendium. This enables the PDF reader functionality for that entity. To learn more about the PDF Reader, visit the [PDF Reader Page](pdf-reader.md).
-
-### Load template (image sheets)
-
-Inside entities, images and sheets can become templates too, which are exported as type .pumi (PUM Image). You can load these templates into any entity to quickly add pre-configured images or sheets.
-
-![entity-template-image](assets/screenshots/entity-template-image.png)
-
-Image templates can be loaded from an exported file, or from the list of existing templates.
-
-### Entity Journals
-
-Entities can have their own journals, separate from the main log. These journals can be used to keep track of notes, background information, or any other relevant details about the entity. 
-
-The player can create any number of journals for each entity, name them, and switch between them using the tabs at the top of the journal area.
-
-![entity-journals](assets/screenshots/entity-journals.png)
-
-Press the "+" button to create a new journal for the entity. 
-
-You can rename, rearrange, and delete journals by press-holding (mobile) or right-clicking (desktop) the journal tab to open the context menu.
-
-![entity-journals-context](assets/screenshots/entity-journals-context.png)

@@ -4,16 +4,18 @@
 
 ---
 
-## The Six Types of Plot Nodes
+## The Six Lists of Plot Nodes
 
-In PUM, you can create and track six main types of Plot Nodes to flesh out your game:
+Plot Nodes are kept in six lists. The first four are the core of every game. The last two are optional, and in PUM Companion they are your characters and locations marked as plot nodes.
 
-1.  **Game or world elements:** Universal features that define your universe and shape its atmosphere (e.g., *oppressive government*, *decaying ecosystem*, *sentient technology*, *crimson fog*).
-2.  **Potential problems:** Dangers, obstacles, or encounters that threaten the protagonists (e.g., *malfunctioning AI assistant*, *spectral apparitions*, *territorial gang*, *perilous terrain*).
-3.  **Useful findings:** Discoveries or assets that can aid the protagonists in their quest (e.g., *decrypted code*, *ancient artifact*, *map of an uncharted zone*, *prototype device*).
-4.  **Pending questions:** Mysteries or questions that you or your characters seek to answer (e.g., *"Who betrayed the rebellion?"*, *"What triggered the collapse of the old society?"*).
-5.  **Relevant Characters:** Protagonists, allies, rivals, or villains.
-6.  **Interesting Locations:** Taverns, dungeons, planets, or buildings.
+1.  **World features:** Truths of the world that affect everybody in it the same way, friend or foe: the features of a planet, factions at war, a shortage of water, a law everyone must obey.
+2.  **Known troubles:** Troubles already out there when the story starts, around or inside the characters. They can be personal (a fear, a debt), social (a rival, a secret), or external (a danger, a storm).
+3.  **Wants or needs:** What the characters are after or must have: a mission, an objective, a wish, or a person or thing to find.
+4.  **Open questions:** The big mysteries, concrete or philosophical. Questions that, once answered, would change the course of the story.
+5.  **Key characters:** People who matter to the plot: allies, rivals, family, whoever is behind a trouble.
+6.  **Notable places:** Places that matter to the plot, from a single room to a whole city or planet.
+
+Write them short. A node is a reminder for you, not a full description, and a short one leaves room for the story to surprise you.
 
 ---
 
@@ -22,17 +24,17 @@ In PUM, you can create and track six main types of Plot Nodes to flesh out your 
 Plot Nodes have two main purposes in your solo session:
 
 1.  **Passive Guidance (Creative Context):** They serve as a quick-reference list for you as the narrator, helping you build context, track active threads, and keep your creative juices flowing.
-2.  **Active Invocation (Random Twists):** When you trigger a **Random prompt** during a Plot Beat, PUM will occasionally select one of your active Plot Nodes and insert it into the prompt. For example, if you have a rival named *Marcus* marked as a Plot Node, a Random Prompt might roll: *"An NPC acts aggressively (Marcus)"*.
+2.  **Active Invocation (Random Twists):** When you trigger a **Plot Push**, six of its ten results (with the Balanced Plot Focus) bring back one of your active Plot Nodes. For example, if your rival *Marcus* is a key character, a Plot Push might roll *"Meet or recall a key character: Marcus"*.
 
-This ensures that your world elements, problems, findings, questions, characters, and locations don't just sit idle on your sheets—they actively reappear in your story, making your world feel alive, dynamic, and interconnected.
+This ensures that your world features, troubles, wants, questions, characters, and locations don't just sit idle on your sheets—they actively reappear in your story, making your world feel alive, dynamic, and interconnected.
 
 ---
 
 ## Tips for Managing Plot Nodes
 
-- **Keep Them Alive:** Remember to update, evolve, and adapt your Plot Nodes as your story progresses. Problems get resolved, questions get answered, and findings get used!
-- **Enable/Disable Nodes:** If a character is captured, or a location is destroyed, you can disable that node in the app so it is no longer invoked by Random Prompts.
-- **Plot Focus:** You can adjust your **Plot Focus** settings to determine how often your Plot Nodes are called by Random Prompts versus general random events.
+- **Keep Them Alive:** Remember to update, evolve, and adapt your Plot Nodes as your story progresses. Troubles get resolved, questions get answered, and wants are met or change.
+- **Enable/Disable Nodes:** If a character is captured, or a location is destroyed, you can disable that node in the app so Plot Pushes no longer invoke it.
+- **Plot Focus:** You can adjust your **Plot Focus** settings to determine how often a Plot Push brings back your Plot Nodes rather than a random event.
 
 ---
 

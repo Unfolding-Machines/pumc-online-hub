@@ -60,10 +60,13 @@ nav:
   - PUM Companion Docs:
     - Main Menu: pum-main-menu.md
     - Guided Setup: pum-new-game-wizard.md
+    - World Building (Worlds, Campaigns & Stories): world-building.md
     - Analog Mode: pum-analog-mode.md
     - Game Interface: game-interface.md
     - Log Panel: log-panel.md
     - Entities Overview: entities-overview.md
+    - Entity Media (Images, Sheets, Maps, PDFs & Journals): entity-media.md
+    - Canvas Boards: canvas-boards.md
     - Plot Tracks: plot-tracks.md
     - Plot Nodes: plot-nodes.md
     - Plot Focus: plot-focus.md
@@ -77,11 +80,15 @@ nav:
     - Foundry VTT Integration: foundry-vtt.md
     - Dice Formula Expressions: dice-formulas.md
     - Random Tables: random-tables.md
-    - Decks & Cards: decks-cards.md
+    - Decks & Cards (Extra): decks-cards.md
+    - Builder Widgets (Extra): builder-widgets.md
+    - Assets & Templates (Tables, Decks, Characters, Sheets): assets-templates.md
+    - Dice Roller & Colored Dice: dice-roller.md
     - Custom 3D Dice: custom-3d-dice.md
     - Markdown Text Styling: markdown-styling.md
     - PDF Reader: pdf-reader.md
-    - Entity Image Editor: entity-image-editor.md
+    - Character Sheets from PDFs: character-sheets.md
+    - Image Editor (Sheets, Maps & Images): entity-image-editor.md
 
 markdown_extensions:
   - pymdownx.superfences:

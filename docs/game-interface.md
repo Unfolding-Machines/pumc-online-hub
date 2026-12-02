@@ -30,7 +30,7 @@ Focus Mode is a special layout for the log panel that minimizes distractions for
 
 ![focus-mode-button](assets/screenshots/focus-mode-button.png)
 
-While the prompt/proposal buttons are visible, focus mode (activated from the top toolbar) fades the rest of the UI so you can review the timeline with fewer distractions.
+While the Plot push and Plot nudge buttons are visible, focus mode (activated from the top toolbar) fades the rest of the UI so you can review the timeline with fewer distractions.
 
 ![focus-mode](assets/screenshots/focus-mode.png)
 
@@ -103,7 +103,7 @@ There are three settings for the cinematic overlay:
 If you have the [AI Assistant](ai-assistant.md) enabled, you will find additional tools in the top bar and throughout the interface:
 
 - **AI Settings (Robot Icon):** Configure your game's AI personality, writing style, and image aesthetic.
-- **Discuss (Chat Icon):** Open a dedicated chat panel to brainstorm ideas, ask for world-building advice, or get creative input from the AI.
+- **Chat (Sparkle Tab):** The tab at the top of the log panel opens a chat with the AI, to brainstorm ideas, ask about your world, or plan what comes next. See [The Chat](ai-assistant.md#the-chat).
 - **Magic Wand Icons:** Found next to many text fields, these allow the AI to suggest content based on your current game context.
 
 ---

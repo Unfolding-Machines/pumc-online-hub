@@ -24,7 +24,7 @@ During game setup, you can choose from several curated plot track types to guide
 *   **Escalating:** A 4-stage track that ramps up in intensity: `Building up` ➔ `Problematic` ➔ `High stakes` ➔ `Cool down`.
 *   **Dungeon:** Structured for exploring high-security facilities or ruins: `Entrance` ➔ `Room 1` through `Room 4` ➔ `Final room` ➔ `Way out`.
 *   **Exploration:** Focused on discovering new regions: `Arrival` ➔ `1st Area` ➔ `2nd Area` ➔ `3rd Area` ➔ `Conclusion`.
-*   **Story Parts:** A classic narrative structure: `Intro` ➔ `Part 1` ➔ `Part 2` ➔ `Part 3` ➔ `Conclusion`.
+*   **Story Parts:** Whole chapters, one beat each: `Intro` ➔ `Chapter 1` ➔ `Chapter 2` ➔ `Chapter 3` ➔ `Wrap-up`.
 *   **Journey:** Great for travel or quest-based stories: `Exposition` ➔ `Rising` ➔ `Climax` ➔ `Falling` ➔ `Resolution`.
 *   **Heroic:** Based on the classic Hero's Journey: `Ordinary world` ➔ `Call to adventure` ➔ `First threshold` ➔ `Enemies & obstacles` ➔ `A great challenge` ➔ `Reward` ➔ `A step back` ➔ `Climactic comeback` ➔ `The return`.
 *   **Survival:** Emphasizes danger and resourcefulness: `Comfort zone` ➔ `Inciting incident` ➔ `Unfamiliar situation` ➔ `Adapt & survive` ➔ `Get a wish` ➔ `Pay the price` ➔ `Return to "normal"` ➔ `Perceive the change`.
@@ -36,7 +36,7 @@ During game setup, you can choose from several curated plot track types to guide
 ## Tips for Using Plot Tracks
 
 - **Be Flexible:** Don’t be afraid to skip, repeat, or change beats as your story evolves. Use the track as a guide, not a constraint.
-- **Freeform Play:** It is also possible to play without a plot structure at all. You can play your stories totally unbounded and freeform by choosing "No plot track" or "Improvised".
+- **Freeform Play:** It is also possible to play without a plot structure at all. You can play your stories totally unbounded and freeform by choosing "No plot track", or a "Custom" track that grows as you play.
 - **Concluding:** When Plot Tracks are concluded, the game will move to the completed games section automatically.
 
 ---

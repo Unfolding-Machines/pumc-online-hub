@@ -1,20 +1,20 @@
 # Plot Nodes
 
-Plot Nodes are the essential elements that make up your story’s universe. They are the people, places, problems, discoveries, and mysteries that drive your narrative forward.
+Plot Nodes are the essential elements that make up your story’s universe. They are the people, places, troubles, goals, and mysteries that drive your narrative forward.
 
 ## What are Plot Nodes?
 Plot Nodes are flexible, freeform entries you create to represent:
 
-- **Game or World Elements:** Key features that define your setting (e.g., ancient ruins, oppressive government, magical storms).
-- **Potential Obstacles:** Dangers, challenges, or enemies (e.g., rival factions, natural disasters, inner fears).
-- **Useful Findings:** Discoveries that help the protagonists (e.g., secret maps, powerful artifacts, hidden allies).
-- **Pending Questions:** Mysteries or unresolved issues (e.g., Who betrayed the rebellion? What lies beyond the forbidden zone?).
-- **Relevant Characters & Interesting Locations:** Important NPCs and places that shape your story.
+- **World Features:** Truths of the world that affect everybody in it the same way (e.g., a city that never sleeps, an oppressive government, a failing harvest).
+- **Known Troubles:** Troubles already out there, personal, social or external (e.g., a debt, a rival, a coming storm).
+- **Wants or Needs:** What the characters are after or must have (e.g., a mission, a missing sister, a way home).
+- **Open Questions:** The big mysteries, whose answers would change the story (e.g., Who betrayed the rebellion? What lies beyond the forbidden zone?).
+- **Key Characters & Notable Places:** Your characters and locations marked as plot nodes.
 
 ## How to Use Plot Nodes
 - Add, edit, or remove nodes as your story evolves.
 - Use them for inspiration, not limitation—leave them vague or detailed as you like.
-- Random Prompts may invoke Plot Nodes for unexpected twists.
+- A Plot Push (formerly Random Prompt) may bring a Plot Node back into the story.
 - Keep your list updated to reflect the current state of your story.
 
 ## In-Game Plot Nodes Panel
@@ -37,12 +37,12 @@ The Plot Nodes Panel helps you track the most important story beats, events, and
 ## Examples
 - **Game Element:** "A city ruled by sentient machines."
 - **Obstacle:** "A deadly sandstorm blocks the only road."
-- **Finding:** "A diary revealing the villain’s true motive."
+- **Want or need:** "Find the diary that tells why she left."
 - **Question:** "Why are the stars disappearing?"
 - **Character:** "Captain Mira, the exiled leader."
 
 ## Tips
-- You can mark characters and locations as Plot Nodes to have them show up in random prompts.
+- You can mark characters and locations as Plot Nodes, so Plot Pushes can bring them back as key characters and notable places.
 - Don’t worry about perfection—Plot Nodes are meant to evolve!
 
 ---

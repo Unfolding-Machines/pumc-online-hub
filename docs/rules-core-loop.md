@@ -14,7 +14,7 @@ If you enjoy this system and want to master the full rules, including advanced t
 
 ## What is a Solo RPG?
 
-In a traditional tabletop RPG (like Dungeons & Dragons or Pathfinder), you have **Players** who control their characters, and a **Game Master (GM)** who controls the world, plays the NPCs, and decides what happens next.
+In a traditional tabletop RPG, you have **Players** who control their characters, and a **Game Master (GM)** who controls the world, plays the NPCs, and decides what happens next.
 
 In a **Solo RPG**, you play alone. You are both the Player and the Game Master:
 - You control your protagonists and decide what they attempt to do.
@@ -33,9 +33,9 @@ graph TD
     A[1. Play the story and journal freely] --> B{Is it time for something relevant?}
     B -- No --> A
     B -- Yes --> C{Do you have an idea?}
-    C -- No / Clueless --> D[Random prompt]
-    C -- Yes --> E[Modify proposal]
-    D --> F[3. Roll the Prompt and Interpret the Situation]
+    C -- No / Clueless --> D[Plot Push]
+    C -- Yes --> E[Plot Nudge]
+    D --> F[3. Roll the Beat and Interpret the Situation]
     E --> F
     F --> G{Was the Beat relevant after playing it?}
     G -- No --> A
@@ -56,12 +56,12 @@ Start writing your story in the log area. Set the scene, describe what your char
 As you write, ask yourself: *Is it time for a major scene, a plot twist, or a turning point in the story?* 
 *   **If No:** Just keep journaling and playing freely.
 *   **If Yes:** Trigger a **Plot Beat** depending on your current inspiration:
-    *   **If you are clueless:** Tap **Random prompt** to let PUM surprise you with a new scene hook or situation.
-    *   **If you already have an idea:** Tap **Modify proposal** to propose your scene idea and let PUM add a random twist or complication to it.
+    *   **If you are clueless:** Tap **Plot push** to let PUM surprise you with something new: an event, or one of your plot nodes coming back into the story. (Plot Push was formerly called Random Prompt.)
+    *   **If you already have an idea:** Tell yourself what you want to happen, then tap **Plot nudge** and let PUM bend your idea a little. (Plot Nudge was formerly called Modified Proposal.)
 
-### 3. Roll the Prompt and Interpret the Situation
-Roll the chosen Plot Beat and interpret the situation. Write down how your characters react to the prompt or the twist, and explore the drama.
-*   **Need details?** Just like in free play, you can ask the **Oracles** to flesh out the details of the prompt (e.g., *"Is anyone else here?"*, *"What is their mood?"*).
+### 3. Roll the Beat and Interpret the Situation
+Roll the chosen Plot Beat and interpret the situation. Write down how your characters react to what the beat brought, and explore the drama.
+*   **Need details?** Just like in free play, you can ask the **Oracles** to flesh out the details of the beat (e.g., *"Is anyone else here?"*, *"What is their mood?"*).
 
 ### 4. Was the Beat relevant after playing it?
 Once the scene wraps up, evaluate how it went:
@@ -73,4 +73,4 @@ When you advance the track, check if you have jumped to a new section of your st
 
 ---
 
-Next: [Plot Beats (Prompts & Proposals)](rules-plot-beats.md)
+Next: [Plot Beats (Pushes & Nudges)](rules-plot-beats.md)

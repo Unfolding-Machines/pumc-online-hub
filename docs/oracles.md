@@ -36,8 +36,9 @@ The Oracles Panel is your source of inspiration and random answers. Use it to re
 
 If you have the [AI Assistant](ai-assistant.md) enabled, you can take your oracle usage to the next level:
 
-- **Answer Directly:** Instead of just getting a "Yes/No" or a random word, you can ask a full question and have the AI provide a narrative answer. The AI rolls the underlying oracles for you and interprets them into a response that fits your current story context.
-- **Build Narrative:** After rolling any oracle or random table, you can use the "Build Narrative" tool to have the AI help you interpret the result. It looks at your current plot, characters, and the oracle result to suggest exactly how that result manifests in your story.
+- **Answer directly:** Instead of just getting a "Yes/No" or a random word, you can ask a full question and have the AI provide a narrative answer. The AI rolls the underlying oracles for you and interprets them into a response that fits your current story context.
+- **Build narrative:** After rolling an oracle or a plot beat, the latest result gets a "Build narrative" button. The AI looks at your current plot, characters, and the result, and writes how that result plays out in your story.
+- **Interpret:** Dice rolls and table rolls get "Interpret" instead, in the entry's menu or as a button. It reads the roll with your rules in mind. See [Build narrative and Interpret](ai-assistant.md#making-sense-of-results-build-narrative-and-interpret).
 
 *Add annotated screenshots to show using oracles, drawing prompts, and customizing decks.*
 

@@ -23,7 +23,7 @@ The **Unfolding Machine series** — **PUM**, **SUM**, and **GUM** — are innov
 
 **Key Features:**
 
-- 🎲 Random prompts and modified proposals
+- 🎲 Plot Pushes and Plot Nudges (formerly random prompts and modified proposals)
 - 🔮 Oracles to answer any kind of question
 - 🧩 Plot nodes to interact with your game as you design it
 - 🌍 Incorporate your own worldbuilding

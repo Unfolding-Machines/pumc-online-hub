@@ -18,13 +18,24 @@ Considerations:
 - Each game has one Main Log that can’t be deleted.
 - Logs that contain plot beat advancements can’t be deleted to avoid losing story progress (you may undo the advancements first if needed).
 - Organize the logs under your own naming scheme (e.g., by session date, scene name, or chapter, important event, world building, etc.).
+- **Move to log** in an entry's menu moves it to another log; with **Select many** you can move several entries at once.
+- **Clear log** deletes all entries of a log but leaves your plot progress unchanged.
 
-## Playing Plot Beats (Random Prompts and Modified Proposals)
-The app is conveniently setup to play Plot Unfolding Machine with ease, and the log panel has built-in buttons to help you generate story prompts and modified proposals on the fly.
+## Entries or Freeform: Two Kinds of Log
+
+When you create a new log, you choose how you want to write in it:
+
+- **Entries** (the default): Play-by-play journaling. You speak as your characters, and every roll and oracle answer gets its own entry, in the order you play. Clear structure, great for dialogue, and every entry has its own menu of actions.
+- **Freeform**: Prose journaling. The log is one page you write freely in the rich editor, like a chapter of a book, with oracle answers, rolls, tables and widgets placed right in your text. More freedom, less structure: you are not tied to a timeline of separate entries.
+
+You can mix both in one game, for example a Freeform log for the story and an Entries log for a session's rolls. To make new games start their Main Log as a freeform page, turn on **Freeform main log** in Settings, Log area. Existing games keep theirs.
+
+## Playing Plot Beats (Plot Pushes and Plot Nudges)
+The log panel has two buttons for the Plot Beats of Plot Unfolding Machine: **Plot push** and **Plot nudge**. On narrow screens they share one **Plot beat** button, which opens a menu with **Push** and **Nudge**.
 
 ![plot-beats](assets/screenshots/plot-beats.png)
 
-Modified proposals invoke alterations to the current plot beat based on your input, while random prompts invoke a fresh prompt for you to draw inspiration from. Random prompts invoke Plot Nodes which you manage in the Plot Nodes panel (go to: [Plot Nodes](plot-nodes.md) to learn more).
+A **Plot Nudge** (formerly Modified Proposal) bends an idea you already have, while a **Plot Push** (formerly Random Prompt) brings something new: a random event, or one of the Plot Nodes you manage in the Plot Nodes panel (go to: [Plot Nodes](plot-nodes.md) to learn more). The tables are in [Plot Beats](rules-plot-beats.md).
 
 Generated Plot Beats are added to the log as entries with a special highlight and an "Advance" button. When you confirm that a plot beat has occurred in your story, tap "Advance" to promote it to the active plot track. This helps keep your story organized and ensures that your plot progresses smoothly (go to: [Plot Tracks](plot-tracks.md) to learn more).
 
@@ -46,8 +57,22 @@ Interacting with log entries can be done through the three-dot menu or by long-p
 - **Download** (with media): Saves attached audio or image files to disk.
 - **Delete** (if allowed): Removes the entry entirely.
 - **Advance** (for plot beats): Promotes a user text entry as a confirmed plot beat.
+- **Rollback** (for plot beats): Undoes a plot beat advancement.
+- **Change speaker**: Credits the entry to another character, or the gamemaster.
+- **Select many** and **Move to log**: Select several entries to copy, move or delete them together, or move one entry to another log.
+- **Send cards** (with cards): Adds the card pictures to an entity's media. See [Decks & Cards](decks-cards.md).
 
-Theere may also be section titles which are fixed:
+With the [AI Assistant](ai-assistant.md) extra, the menu also holds:
+
+- **Illustrate**: Makes a picture of what the entry tells.
+- **Animate**: Turns the entry or its picture into a short clip (OpenRouter only).
+- **Read aloud**: A narrator voice reads the entry.
+- **Interpret** (on dice and table rolls): The AI tells what the roll means for your story.
+- **Show prompt**: On AI entries, shows what they were asked for, and reruns the latest one.
+
+These are explained in [Actions on a Log Entry](ai-assistant.md#actions-on-a-log-entry).
+
+There may also be section titles which are fixed:
 
 ![log-sec-header](assets/screenshots/log-sec-header.png)
 
@@ -103,6 +128,6 @@ To enable voice notes, go to Settings → Microphone Input and toggle it on, the
 ![voice-notes](assets/screenshots/voice-notes.png)
 
 ## Dice Roller
-Enable the Dice Roller by clicking the floating dice icon at the bottom right of the log panel.
+Enable the Dice Roller by clicking the floating dice icon at the bottom right of the log panel. To choose which dice it shows, add colored dice and make roll buttons, see [Dice Roller & Colored Dice](dice-roller.md).
 
 If you have 3D Dice Extra enabled (go to: [3D Dice Customization](custom-3d-dice.md) to learn more), you will see the enhanced roller with 3D dice icons, and if imported, any custom dice you have added. You may scroll horizontally to see all available dice types.

@@ -8,10 +8,10 @@ Here is a short, step-by-step example of how a solo roleplaying session unfolds 
 
 *   **Protagonist:** Silas, a rogue.
 *   **Plot Nodes:**
-    *   *Silas* (Relevant Character)
-    *   *Merchant's Manor* (Interesting Location)
-    *   *The Merchant's Alarm Ward* (Potential Problem)
-    *   *Ring of Master Keys* (Useful Finding)
+    *   *Silas* (Key Character)
+    *   *Merchant's Manor* (Notable Place)
+    *   *The Merchant's Alarm Ward* (Known Trouble)
+    *   *Find a way into the study* (Want or Need)
 *   **Plot Track:** Standard (`Exposition` ➔ `Confrontation` ➔ `Resolution`).
 *   **Plot Focus:** Balanced.
 
@@ -19,10 +19,10 @@ Silas is trying to sneak into the Merchant's Manor to steal a magical amulet.
 
 ---
 
-## Beat 1: Proposing the Scene (Modify proposal)
+## Beat 1: Bending an Idea (Plot Nudge)
 
-*   **Player's Proposal:** Silas wants to sneak through the manor's gardens and slip inside through the servant's entrance.
-*   **PUM Roll:** **Make the location less favorable** (Modify proposal result)
+*   **Player's Idea:** Silas wants to sneak through the manor's gardens and slip inside through the servant's entrance.
+*   **PUM Roll:** **Make the location less favorable** (Plot Nudge result)
 *   **Interpretation:** Silas successfully slips into the gardens, but finds that the merchant has recently laid down loud, crunchy gravel paths and installed bright security lanterns. Stealth is going to be much harder than expected!
 
 ---
@@ -45,19 +45,19 @@ Silas waits for the guard to turn away and dashes toward the servant's door.
 
 ---
 
-## Beat 2: Advancing the Story (Random prompt)
+## Beat 2: Advancing the Story (Plot Push)
 
 Now inside the manor's dark hallway, Silas wants to search for the merchant's study.
 
-*   **PUM Roll:** **Locate or trace a useful finding** (Random prompt result)
-*   **Node Invoked:** **Ring of Master Keys** (Useful Finding Plot Node)
-*   **Interpretation:** While searching the hallway, Silas spots a small ring of master keys hanging on a hook near the servant's pantry. Since his lockpick is broken, this is an incredibly useful finding! He grabs the keys, which will let him open any door in the manor without needing lockpicks.
+*   **PUM Roll:** **Make progress on a want or need** (Plot Push result)
+*   **Node Invoked:** **Find a way into the study** (Want or Need Plot Node)
+*   **Interpretation:** While searching the hallway, Silas spots a small ring of master keys hanging on a hook near the servant's pantry. Since his lockpick is broken, this is exactly the progress he needed! He grabs the keys, which will open the study door without any lockpick.
 
 ---
 
 ## Wrapping Up
 
-Silas writes down these events in his log. Since he has successfully entered the manor and found a key asset, the Player decides this scene is complete. 
+Silas writes down these events in his log. Since he has successfully entered the manor and found the keys to the study, the Player decides this scene is complete. 
 
 The Player clicks the active box on the **Plot Track** to advance from **Exposition** to **Confrontation**, and prepares for the next scene: navigating the manor's interior to find the study!
 

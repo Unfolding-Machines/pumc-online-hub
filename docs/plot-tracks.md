@@ -27,8 +27,10 @@ You can edit, expand, or rename sections of your Plot Track at any time. For imp
 ## Advancing the Plot
 You move forward on the Plot Track by playing Plot Beats. These can be:
 
-- **Random Prompts:** Let PUM suggest what happens next.
-- **Modified Proposals:** Propose an important moment, and let PUM add a modification.
+- **Plot Push** (formerly Random Prompt): when you have no idea what happens next, PUM puts something new into the story.
+- **Plot Nudge** (formerly Modified Proposal): when you have an idea, PUM bends it a little.
+
+See [Plot Beats](rules-plot-beats.md) for the tables.
 
 Each Plot Beat can be a scene, event, or turning point. Use them to mark progress, celebrate victories, or introduce complications.
 
