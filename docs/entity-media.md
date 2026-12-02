@@ -51,7 +51,7 @@ Right-click an item in the gallery (or long press it) for its menu. Depending on
 *   **Duplicate image:** Make a copy, for example to try something without touching the original.
 *   **Save as reusable Asset:** Save it, with everything on it, to add to other entities later. See [Assets & Templates](assets-templates.md#templating-a-whole-character-or-one-sheet).
 *   **Download image** or **Download PDF:** Save it to your device.
-*   **Configure AI use** (PDFs): Prepare the PDF as a book the AI can read. See [Books](ai-assistant.md#books).
+*   **Configure AI use** (PDFs): Prepare the PDF as a book the AI can read. See [Books](ai-context.md#books).
 *   **Delete image** or **Delete PDF.**
 
 ### Pinned pictures
@@ -77,4 +77,4 @@ Journals are the written side of an entity: background, notes, secrets, what hap
 
 Journals use the rich editor, with headings, lists, tables, links to other entities and pages, and widgets such as numbers and checkboxes (see [Builder Widgets](builder-widgets.md)). The AI writing actions are in its toolbar too (see [AI Assistant](ai-assistant.md)).
 
-The **Gamemaster** can also have two special tabs: **Plot scope**, what your story is about, and **Rulebook**, the rules the AI should know. See [What the AI Knows About Your Story](ai-assistant.md#what-the-ai-knows-about-your-story).
+The **Gamemaster** can also have two special tabs: **Plot scope**, what your story is about, and **Rulebook**, the rules the AI should know. See [What the AI Knows About Your Story](ai-context.md).

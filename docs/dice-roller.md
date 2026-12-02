@@ -2,7 +2,7 @@
 
 The dice roller sits in the log panel; turn it on with **Show dice roller** in Settings, Log area, or with the floating dice button. Tap dice to add them to the roll, set a modifier, and press **Roll**. The result lands in your log.
 
-The dice roller and its customization are part of the core app. Rolling animated 3D dice needs the [3D Dice](custom-3d-dice.md) extra, which works without any setup once it's active.
+The dice roller and its customization are part of the core app. Rolling animated 3D dice needs the [3D Dice](3d-dice.md) extra; once it is unlocked, turn on **Use 3D dice** in Settings.
 
 ---
 

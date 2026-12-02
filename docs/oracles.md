@@ -2,6 +2,8 @@
 
 Oracles are a core feature of Plot Unfolding Machine, providing inspiration and answers to your questions as you play. This section summarizes the types of oracles, how to use them, and best practices from the official rulebook.
 
+The oracle panel is available everywhere you play: in a story, in World Building, in [Analog Mode](pum-analog-mode.md), and at a co-op table. Its answers go to the log of wherever you are.
+
 ## What is an Oracle?
 An Oracle is a randomizer that helps you answer questions, resolve uncertainty, or generate new ideas. Oracles can be as simple as a yes/no answer or as complex as a full scene prompt.
 
@@ -38,7 +40,7 @@ If you have the [AI Assistant](ai-assistant.md) enabled, you can take your oracl
 
 - **Answer directly:** Instead of just getting a "Yes/No" or a random word, you can ask a full question and have the AI provide a narrative answer. The AI rolls the underlying oracles for you and interprets them into a response that fits your current story context.
 - **Build narrative:** After rolling an oracle or a plot beat, the latest result gets a "Build narrative" button. The AI looks at your current plot, characters, and the result, and writes how that result plays out in your story.
-- **Interpret:** Dice rolls and table rolls get "Interpret" instead, in the entry's menu or as a button. It reads the roll with your rules in mind. See [Build narrative and Interpret](ai-assistant.md#making-sense-of-results-build-narrative-and-interpret).
+- **Interpret:** Dice rolls and table rolls get "Interpret" instead, in the entry's menu or as a button. It reads the roll with your rules in mind. See [Build narrative and Interpret](ai-writing.md#making-sense-of-results-build-narrative-and-interpret).
 
 *Add annotated screenshots to show using oracles, drawing prompts, and customizing decks.*
 

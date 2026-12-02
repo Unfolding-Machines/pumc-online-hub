@@ -11,7 +11,7 @@ Boards are part of the core app. The **Progress clock**, **Progress track** and 
 *   **The Board tab:** One board for the whole game, in a tab beside the Overview. Turn it on in Settings, User Interface, with **Board tab**.
 *   **Board documents:** As many boards as you like, each kept as a document of its own: one for a city, one for a heist plan, one for the family tree of a dynasty. Create one like any other entry, choosing **Board**, or add one from inside another board. In World building, a world's library can hold board documents too.
 
-Both work the same way.
+Both work the same way. A board document is an entry like any other, alongside characters, locations, documents and PDFs. The Board tab is the one board that belongs to the story itself.
 
 ---
 
@@ -58,4 +58,4 @@ Use **Zoom to fit** to see the whole board. **Undo** and **Redo** work for every
 
 ## Boards and the AI
 
-With the [AI Assistant](ai-assistant.md) extra, the AI reads your boards when it answers, so it knows who is where and how things connect. In its answers it can also [propose changes](ai-assistant.md#proposed-changes) to a board, such as a character now present in an area or a clock moving on. Nothing changes until you apply them.
+With the [AI Assistant](ai-assistant.md) extra, the AI reads your boards when it answers, so it knows who is where and how things connect. In its answers it can also [propose changes](ai-proposals.md#proposed-changes) to a board, such as a character now present in an area or a clock moving on. Nothing changes until you apply them.

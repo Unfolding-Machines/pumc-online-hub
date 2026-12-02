@@ -4,6 +4,14 @@ The Log Panel is your adventure’s living journal. Write your descriptions and 
 
 ![log-panel](assets/screenshots/log-panel.png)
 
+## Where You Find a Log
+
+A log panel is there wherever you play or prepare:
+
+- **In a story**, the full log described on this page: several logs, Entries or Freeform, plot beats, and every entry action.
+- **In World Building**, the world log: a simpler record for notes, rolls and oracle answers while you build your world. You can edit entries and clear the log. When the AI drafts a new story in that world, it reads your latest world log notes.
+- **In Analog Mode** and at a **co-op table**, a log of the rolls, oracle answers and notes of that session.
+
 ## Log File Manager
 - Tap the header badge (the receipt icon + log name) to open the log selector dialog. Pick any log, rename it, delete an unused one, or add a fresh log so different scenes or campaigns stay organized.
 - The dialog lists every log file, highlights the Main Log, and lets you rename, remove, or create logs without losing existing entries. Empty log slots show up immediately after creation.
@@ -70,7 +78,7 @@ With the [AI Assistant](ai-assistant.md) extra, the menu also holds:
 - **Interpret** (on dice and table rolls): The AI tells what the roll means for your story.
 - **Show prompt**: On AI entries, shows what they were asked for, and reruns the latest one.
 
-These are explained in [Actions on a Log Entry](ai-assistant.md#actions-on-a-log-entry).
+These are explained in [Actions on a Log Entry](ai-writing.md#actions-on-a-log-entry).
 
 There may also be section titles which are fixed:
 
@@ -130,4 +138,4 @@ To enable voice notes, go to Settings → Microphone Input and toggle it on, the
 ## Dice Roller
 Enable the Dice Roller by clicking the floating dice icon at the bottom right of the log panel. To choose which dice it shows, add colored dice and make roll buttons, see [Dice Roller & Colored Dice](dice-roller.md).
 
-If you have 3D Dice Extra enabled (go to: [3D Dice Customization](custom-3d-dice.md) to learn more), you will see the enhanced roller with 3D dice icons, and if imported, any custom dice you have added. You may scroll horizontally to see all available dice types.
+If you have the [3D Dice](3d-dice.md) extra enabled, you will see the enhanced roller with 3D dice icons, and if imported, any custom dice you have added. You may scroll horizontally to see all available dice types.

@@ -1,4 +1,4 @@
-# Custom 3D Dice Pack Developer Guide
+# Custom 3D Dice Packs: Creator Guide
 
 ## JSON Structure Overview
 

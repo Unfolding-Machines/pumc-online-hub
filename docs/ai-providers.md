@@ -1,4 +1,4 @@
-# AI Provider Tutorial  
+# AI Providers: API Keys & Models
 
 > **Disclaimer:** *This tutorial is to configure AI Providers for the AI Assistant Extra. Please read [AI Assistant](ai-assistant.md) first*
 
@@ -31,7 +31,7 @@
 - **Step 5:** Paste the API key into PUMC and adjust the provider settings in PUMC for your desired model, context size, and image quality.
 - **Step 6:** Add credit to OpenAI in the [Billing Page](https://platform.openai.com/settings/organization/billing/overview). 
 
-## 2. Replicate (Advanced)
+## 3. Replicate (Advanced)
 - **Step 1:** Login to your Replicate account or create a [Replicate account](https://replicate.com/).
 - **Step 2:** Navitate to the [API Tokens Page](https://replicate.com/account/api-tokens)
 - **Step 3:** Enter a token name and click "Create Token."
@@ -42,7 +42,7 @@
 - **Step 6:** Add credit to your account on the [Billing Page](https://replicate.com/account/billing)
 - **Step 7:** Find the desired model based on the art you want and your budget on the [Models Page](https://replicate.com/collections/text-to-image), and paste the model into PUMC. Adjust the image sized based on your budget.
 
-## 2. HuggingFace (Advanced)
+## 4. HuggingFace (Advanced)
 - **Step 1:** Login to your HuggingFace account or create a [HuggingFace account](https://huggingface.co/)
 - **Step 2:** Navigate to the [Access Tokens Page](https://huggingface.co/settings/tokens)
 - **Step 3:** Click on "Create new token"
@@ -58,7 +58,7 @@
 - **Step 8:** Find the desired model based on the art and text you want and your budget on the [Models Page](https://huggingface.co/models), and paste the model name into PUMC settings.  If using image models, adjust the image quality based on your budget.
 
 
-## 2. OpenRouter (Advanced)
+## 5. OpenRouter (Advanced)
 - **Step 1:** Login to your OpenRouter account or create an [OpenRouter Account](https://openrouter.ai/).
 - **Step 2:** Navigate to the [API Keys Page](https://openrouter.ai/settings/keys) and click "Create API Key."
 > ![ai-openrouter-1](assets/screenshots/ai-openrouter-1.png)

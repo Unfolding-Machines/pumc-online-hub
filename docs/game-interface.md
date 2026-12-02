@@ -103,7 +103,7 @@ There are three settings for the cinematic overlay:
 If you have the [AI Assistant](ai-assistant.md) enabled, you will find additional tools in the top bar and throughout the interface:
 
 - **AI Settings (Robot Icon):** Configure your game's AI personality, writing style, and image aesthetic.
-- **Chat (Sparkle Tab):** The tab at the top of the log panel opens a chat with the AI, to brainstorm ideas, ask about your world, or plan what comes next. See [The Chat](ai-assistant.md#the-chat).
+- **Chat (Sparkle Tab):** The tab at the top of the log panel opens a chat with the AI, to brainstorm ideas, ask about your world, or plan what comes next. See [The Chat](ai-chat.md).
 - **Magic Wand Icons:** Found next to many text fields, these allow the AI to suggest content based on your current game context.
 
 ---

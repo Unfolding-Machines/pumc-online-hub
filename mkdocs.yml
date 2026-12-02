@@ -63,13 +63,14 @@ nav:
       - Guided Setup: pum-new-game-wizard.md
       - Game Interface: game-interface.md
       - Analog Mode: pum-analog-mode.md
-    - Playing a Story:
+    - Log, Oracles & Boards:
       - Log Panel: log-panel.md
+      - Oracles: oracles.md
+      - Canvas Boards: canvas-boards.md
+    - Plot (Stories):
       - Plot Track Panel: plot-tracks.md
       - Plot Nodes Panel: plot-nodes.md
       - Plot Focus: plot-focus.md
-      - Oracles: oracles.md
-      - Canvas Boards: canvas-boards.md
     - Characters, Places & Documents:
       - Entities Overview: entities-overview.md
       - Entity Media: entity-media.md
@@ -80,7 +81,6 @@ nav:
       - Dice Roller & Colored Dice: dice-roller.md
       - Dice Formula Expressions: dice-formulas.md
       - Random Tables: random-tables.md
-      - Custom 3D Dice: custom-3d-dice.md
     - Worlds:
       - World Building: world-building.md
     - Your Data:
@@ -93,11 +93,21 @@ nav:
       - Markdown Text Styling: markdown-styling.md
       - Foundry VTT Integration: foundry-vtt.md
   - Extras (Paid):
-    - AI Assistant: ai-assistant.md
-    - AI Providers: ai-providers.md
+    - AI Assistant:
+      - Overview & Setup: ai-assistant.md
+      - AI Providers: ai-providers.md
+      - Game Settings & Preferences: ai-game-settings.md
+      - What the AI Knows: ai-context.md
+      - Creating a Story with AI: ai-draft-game.md
+      - Writing & Playing with AI: ai-writing.md
+      - Proposed Changes & Questions: ai-proposals.md
+      - The AI Chat: ai-chat.md
     - Decks & Cards: decks-cards.md
     - Builder Widgets: builder-widgets.md
     - Crystal Theme: crystal-theme.md
+    - 3D Dice:
+      - 3D Dice: 3d-dice.md
+      - Custom 3D Dice Packs (Creators): custom-3d-dice.md
 
 markdown_extensions:
   - pymdownx.superfences:
