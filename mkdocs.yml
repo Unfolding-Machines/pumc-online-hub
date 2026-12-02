@@ -81,8 +81,7 @@ nav:
       - Dice Roller & Colored Dice: dice-roller.md
       - Dice Formula Expressions: dice-formulas.md
       - Random Tables: random-tables.md
-    - Worlds:
-      - World Building: world-building.md
+    - World Building: world-building.md
     - Your Data:
       - Saving & Loading: pum-saving-loading.md
       - Cloud Sync & Backups: pum-cloud-backup.md
