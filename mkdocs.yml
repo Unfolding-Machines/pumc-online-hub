@@ -31,8 +31,8 @@ theme:
   features:
     - content.code.copy
     - content.tabs
+    - navigation.tabs
     - navigation.sections
-    - navigation.expand
     - navigation.top
     - toc.integrate
   language: en
@@ -44,52 +44,61 @@ theme:
 extra_css:
   - stylesheets/custom.css
 nav:
-  - Welcome Page: index.md
-  - PUM Companion: pum-companion.md
-  - PUM Lite (Free): pum-lite.md
-  - Lite vs Companion: pum-lite-vs-companion.md
-  - About the Unfolding Machines: about-pum.md
-  - Get the games (Links): get-the-games.md
-  - PUM Gameplay Quick Reference Rules:
+  - Start Here:
+    - Welcome: index.md
+    - PUM Companion: pum-companion.md
+    - PUM Lite (Free): pum-lite.md
+    - Lite vs Companion: pum-lite-vs-companion.md
+    - Get the Games: get-the-games.md
+    - About the Unfolding Machines: about-pum.md
+  - Rules (PUM v10):
     - Core Loop: rules-core-loop.md
     - Plot Beats: rules-plot-beats.md
     - The Oracles: rules-oracles.md
     - Plot Tracks: rules-plot-tracks.md
     - Plot Nodes: rules-plot-nodes.md
     - Gameplay Example: rules-example.md
-  - PUM Companion Docs:
-    - Main Menu: pum-main-menu.md
-    - Guided Setup: pum-new-game-wizard.md
-    - World Building (Worlds, Campaigns & Stories): world-building.md
-    - Analog Mode: pum-analog-mode.md
-    - Game Interface: game-interface.md
-    - Log Panel: log-panel.md
-    - Entities Overview: entities-overview.md
-    - Entity Media (Images, Sheets, Maps, PDFs & Journals): entity-media.md
-    - Canvas Boards: canvas-boards.md
-    - Plot Tracks: plot-tracks.md
-    - Plot Nodes: plot-nodes.md
-    - Plot Focus: plot-focus.md
-    - Oracles: oracles.md
+  - App Guide:
+    - Getting Started:
+      - Main Menu: pum-main-menu.md
+      - Guided Setup: pum-new-game-wizard.md
+      - Game Interface: game-interface.md
+      - Analog Mode: pum-analog-mode.md
+    - Playing a Story:
+      - Log Panel: log-panel.md
+      - Plot Track Panel: plot-tracks.md
+      - Plot Nodes Panel: plot-nodes.md
+      - Plot Focus: plot-focus.md
+      - Oracles: oracles.md
+      - Canvas Boards: canvas-boards.md
+    - Characters, Places & Documents:
+      - Entities Overview: entities-overview.md
+      - Entity Media: entity-media.md
+      - Character Sheets from PDFs: character-sheets.md
+      - Image Editor: entity-image-editor.md
+      - PDF Reader: pdf-reader.md
+    - Dice, Tables & Cards:
+      - Dice Roller & Colored Dice: dice-roller.md
+      - Dice Formula Expressions: dice-formulas.md
+      - Random Tables: random-tables.md
+      - Custom 3D Dice: custom-3d-dice.md
+    - Worlds:
+      - World Building: world-building.md
+    - Your Data:
+      - Saving & Loading: pum-saving-loading.md
+      - Cloud Sync & Backups: pum-cloud-backup.md
+      - Sharing your Game: sharing-your-game.md
+      - Assets & Templates: assets-templates.md
+    - Settings & Integrations:
+      - Application Settings: pum-application-settings.md
+      - Markdown Text Styling: markdown-styling.md
+      - Foundry VTT Integration: foundry-vtt.md
+  - Extras (Paid):
     - AI Assistant: ai-assistant.md
     - AI Providers: ai-providers.md
-    - Crystal Theme (Extra): crystal-theme.md
-    - Application Settings: pum-application-settings.md
-    - Saving & Loading: pum-saving-loading.md
-    - Sharing your game: sharing-your-game.md
-    - Cloud Backup: pum-cloud-backup.md
-    - Foundry VTT Integration: foundry-vtt.md
-    - Dice Formula Expressions: dice-formulas.md
-    - Random Tables: random-tables.md
-    - Decks & Cards (Extra): decks-cards.md
-    - Builder Widgets (Extra): builder-widgets.md
-    - Assets & Templates (Tables, Decks, Characters, Sheets): assets-templates.md
-    - Dice Roller & Colored Dice: dice-roller.md
-    - Custom 3D Dice: custom-3d-dice.md
-    - Markdown Text Styling: markdown-styling.md
-    - PDF Reader: pdf-reader.md
-    - Character Sheets from PDFs: character-sheets.md
-    - Image Editor (Sheets, Maps & Images): entity-image-editor.md
+    - Decks & Cards: decks-cards.md
+    - Builder Widgets: builder-widgets.md
+    - Crystal Theme: crystal-theme.md
 
 markdown_extensions:
   - pymdownx.superfences:

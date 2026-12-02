@@ -55,28 +55,14 @@ Exporting and importing lets you back up your games, move them between devices, 
 	- Use the **Import** option to add a game from a file or from Google Drive.
 	- Imported games appear in your Main Menu alongside your other saves.
 
-- **Google Drive Integration:**
-	- You can import and export directly to Google Drive for easy cloud backup and transfer.
-	- For full details, see the [Cloud Backup](pum-cloud-backup.md) documentation.
+- **Cloud:**
+	- Backups can also be saved to and restored from your cloud account. See [Cloud Sync & Backups](pum-cloud-backup.md).
 
 ---
 
-## How Cloud Backup Interacts with Saving
+## Playing on Several Devices
 
-- **Cloud Sync:**
-	- If you enable Google Drive integration, your saves can be automatically or manually backed up to the cloud.
-	- This keeps your adventures safe even if you lose your device.
-	- You can restore games from the cloud on any device where PUM Companion is installed.
-
-- **Manual Cloud Upload/Download:**
-	- You can manually upload a save to Google Drive or download a backup at any time.
-	- Use this to transfer games between devices or recover from a backup.
-
-- **Auto-Save to Cloud:**
-	- When enabled, every time your game is saved locally, it is also synced to Google Drive.
-
-- **For setup and troubleshooting, see:**
-	- [Cloud Backup](pum-cloud-backup.md)
+To keep your games up to date between your computer and your phone, turn on **Cloud Sync** with Google Drive or iCloud. Backups (`.pumc` and `.pumw` files) keep whole copies of a game. Both are explained in [Cloud Sync & Backups](pum-cloud-backup.md).
 
 ---
 
@@ -85,8 +71,7 @@ Exporting and importing lets you back up your games, move them between devices, 
 - Save often, especially before major story events or big changes.
 - Export backups regularly to another location (cloud or external drive).
 - Use clear, descriptive names for your games to avoid confusion.
-- Enable cloud backup for extra safety and easy device transfers.
-- Periodically check that your cloud backups are up to date.
+- Turn on Cloud Sync to play the same games on several devices, and Daily backup for extra safety.
 
 ---
 

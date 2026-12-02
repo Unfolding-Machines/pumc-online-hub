@@ -1,4 +1,4 @@
-# Plot Tracks
+# Plot Track Panel
 
 Plot Tracks are the backbone of your story’s structure in PUM. They help you organize your adventure into meaningful sections and keep your narrative moving forward.
 

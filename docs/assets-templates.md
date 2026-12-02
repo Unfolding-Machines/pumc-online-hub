@@ -1,4 +1,4 @@
-# Assets & Templates
+# Assets & Templates: Tables, Decks, Characters & Sheets
 
 **Assets** are the things you make once and reuse across your games: random tables, decks of cards, whole characters, locations and documents, and image sheets such as a blank character sheet with its widgets.
 

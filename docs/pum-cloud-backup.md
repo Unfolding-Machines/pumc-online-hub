@@ -1,94 +1,70 @@
-# Cloud Backup
+# Cloud Sync & Backups (Google Drive, iCloud)
 
-PUM Companion lets you keep your adventures safe and always accessible by backing up your games to Google Drive. This feature is perfect for playing across multiple devices, sharing your stories, and protecting your progress from loss.
+Play on your desktop in the evening and pick up on your phone the next day: **Cloud Sync** keeps your games and worlds up to date across your devices, through your own **Google Drive** or **iCloud**. On top of that, **backups** keep whole copies of a game in one file, for safekeeping or to send to someone.
 
----
-
-## Why Use Cloud Backup?
-
-- **Never lose your progress:** Your games are safely stored in the cloud, even if you lose or change your device.
-- **Play anywhere:** Start a game on one device and continue on another—your saves are always up to date.
-- **Easy sharing:** Send your adventures to friends or move them between your own devices with just a few taps.
+Cloud Sync and backups are part of the core app.
 
 ---
 
-## Setting Up Cloud Backup
+## Setting Up Cloud Sync
 
-1. **Open Application Settings:**
-	- Go to the Main Menu and tap the settings (gear) icon.
-2. **Find Cloud Sync:**
-	- Look for the Cloud Sync or Google Drive section.
-3. **Connect Your Google Account:**
-	- Tap “Connect” and sign in with your Google account.
-	- Authorize PUM Companion to access your Drive. This is required for backup and restore.
-4. **Enable Cloud Backup:**
-	- Turn on auto-save to cloud for automatic protection, or use manual upload/download as needed.
+Do this on every device you play on, with the **same account**:
 
----
+1.  Open **Settings** and the cloud tab.
+2.  Turn on **Enable cloud save**.
+3.  Choose the **Cloud provider**:
+    *   **Google Drive:** Works on every platform. Recommended for playing across, say, a Windows computer and an Android phone.
+    *   **iCloud:** Apple devices only, and iCloud Drive must be on.
+4.  **Login to Google Drive** or **Connect to iCloud**.
+5.  Make sure **Cloud Sync** is on.
 
-## How to Use Cloud Backup
-
-### Automatic Cloud Saving
-- When auto-save to cloud is enabled, your game is backed up to Google Drive every time you save or make changes.
-- You don’t need to do anything extra—just play as usual and your progress is protected.
-
-### Manual Upload and Download
-- **Upload:**
-  - From the Main Menu or game settings, choose “Upload to Cloud” to back up your current game immediately.
-- **Download:**
-  - On a new device, or after reinstalling the app, connect your Google account and tap “Download from Cloud” to restore your games.
-- **Status:**
-  - Check the Application Settings to see the status of your last cloud backup and confirm everything is up to date.
+Then turn Cloud Sync on for each game you want on your other devices. In a game, open the menu and choose **Backup/export game**, and switch on **Cloud Sync for this game**. A game with it off stays on that device only. Worlds have the same switch for themselves.
 
 ---
 
-## Playing Across Multiple Devices
+## How Playing Across Devices Works
 
-Cloud backup makes it easy to play your adventures on any device you own:
+*   **While you play,** your changes upload on their own, a short while after you make them. **Cloud Sync interval** in Settings sets how long that wait is.
+*   **When you open a game,** the app first checks the cloud and brings in what you played on your other devices. A short "Checking the cloud for game updates…" shows while it does.
+*   **On a new device,** your synced games appear in the list of Cloud Sync games as **Not on this device**. Open one to download it. **Update games** brings all your games up to date at once.
+*   **When you quit,** the app finishes uploading first. You can choose **Quit without uploading** if you must, and the upload continues the next time you open the app.
 
-1. **Set up Cloud Backup on all devices:**
-	- On each device, connect the same Google account in Application Settings > Cloud Sync.
-2. **Upload your game from your main device:**
-	- Make sure your latest progress is saved and uploaded to the cloud.
-3. **Download your game on another device:**
-	- Open PUM Companion, connect your Google account, and download your saves from the cloud.
-4. **Continue your adventure:**
-	- Your game will appear in the Main Menu, ready to play from where you left off.
+**One device at a time.** Cloud Sync keeps your devices in step between sessions, not live. Close the game on one device before you play it on another, and give it a moment to upload.
 
-**Tip:** Always upload your latest progress before switching devices to avoid missing any changes.
+### Offline
 
----
+You can play a synced game offline. The app warns you that your changes will differ from the cloud until you reconnect. Once you are back online, they upload as usual, unless you also played the same game on another device in the meantime (see below).
 
-## Sharing Saves with Friends
+### When two devices disagree
 
-Want to share your story or collaborate? Cloud backup makes it simple:
+If the same game changed on two devices without syncing in between, the app asks you, when you open it, which version to keep:
 
-1. **Upload your game to the cloud.**
-2. **Share the save file:**
-	- Export your game and send the file to your friend (via email, cloud storage, etc.), or let them access it via Google Drive if you share the file directly.
-3. **Your friend imports the save:**
-	- They can import the file into their own PUM Companion app and continue the adventure.
+*   **Keep this device's version**
+*   **Use the cloud version**
+*   **Keep both**, which keeps each as its own game
+
+You can also **Pause sync for this session**, or choose **Play the local copy** to play now and decide later.
 
 ---
 
-## Best Practices for Cloud Saves
+## Backups
 
-- **Always connect the same Google account** on all your devices to keep your saves in sync.
-- **Upload your game before switching devices** to ensure you have the latest version everywhere.
-- **Check backup status regularly** in Application Settings to confirm your saves are up to date.
-- **Use both cloud and local exports** for maximum safety—cloud for convenience, local for extra backup.
-- **Keep your internet connection stable** during uploads and downloads to avoid incomplete saves.
-- **If you play on multiple devices at once,** always upload your progress before switching, and download the latest save before playing.
+A backup is a whole game in a single file: `.pumc` for a story, `.pumw` for a world. Use them to keep safe copies, to move a game without Cloud Sync, or to give a game to a friend.
 
----
+*   **Backup/export game** in a game's menu saves a backup to a file or to the cloud. Worlds have their own backup option.
+*   **Auto-backup** uploads a full backup of the current game on a timer (**Auto-backup interval**) and when you return to the main menu.
+*   **Daily backup** uploads a full backup once a day, and **Daily backup count** sets how many to keep.
+*   To bring one back, use **Import stories and worlds** on the main menu: import a file, restore a backup, or browse your cloud files.
 
-## Troubleshooting & Tips
+Restoring a backup of a game that also uses Cloud Sync replaces the game on this device, but the cloud keeps its own copy, which may come back the next time the game syncs. If you want the backup to become the version everywhere, keep this device's version when asked.
 
-- If you don’t see your latest game on another device, make sure you uploaded it from your main device and downloaded it on the new one.
-- If you change your Google account, reconnect in Application Settings to restore access to your cloud saves.
-- For large games or slow connections, uploads and downloads may take a little longer—wait for the status to confirm completion.
-- If you ever have issues, exporting a local backup is a good safety net.
+**Upload on mobile data** lets uploads run on a mobile connection. It is off by default.
 
 ---
 
-*Add annotated screenshots for each step and workflow as needed to further clarify the process.*
+## Tips
+
+*   Use the same Google account, or the same Apple ID, on every device.
+*   Let a game finish uploading before switching devices, and open it on the other device to bring in the changes.
+*   Keep **Daily backup** on as a safety net: Cloud Sync follows your latest changes, and a backup lets you go back to an earlier day.
+*   For a readable copy of your story (PDF or text), see [Sharing your game](sharing-your-game.md) instead.

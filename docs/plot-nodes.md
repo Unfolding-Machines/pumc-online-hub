@@ -1,4 +1,4 @@
-# Plot Nodes
+# Plot Nodes Panel
 
 Plot Nodes are the essential elements that make up your story’s universe. They are the people, places, troubles, goals, and mysteries that drive your narrative forward.
 
