@@ -8,7 +8,7 @@ The PDF Reader is part of the core app. **Extract tables** and **Configure AI us
 
 ## Toolbar Actions for Your Game
 
-*   **Extract sheet:** Turns the page you are on, and optionally the next ones, into a **sheet**, a **map** or an **image** on one or several entities at once. **Combine pages** joins them into one. See [Character Sheets from PDFs](character-sheets.md#from-a-pdf-already-in-the-app-extract-sheet).
+*   **Sheet from PDF:** Turns the page you are on, and optionally the next ones, into a **sheet**, a **map** or an **image**. Add it to one or several entities at once, save it as a reusable asset, or both. A fillable form keeps its fields, ready to fill in. See [Character Sheets from PDFs](character-sheets.md#while-reading-a-pdf).
 *   **Extract tables:** The AI copies the random tables printed on this page (up to four pages in a row) into ready-to-roll random tables. See [Random Tables](random-tables.md#copying-tables-from-a-pdf-with-ai-extract-from-pdf).
 *   **Configure AI use:** Prepares the PDF as a book the AI can read when it answers and writes. See [Books](ai-context.md#books).
 *   **Page Shift:** Sets the offset between the PDF's own page numbers and the page numbers printed in the book, so that "page 42" means the same page as in the index. Links, favorites and extracted tables then use the book's numbers.

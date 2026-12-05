@@ -56,6 +56,25 @@ Use **Zoom to fit** to see the whole board. **Undo** and **Redo** work for every
 
 ---
 
+## Reusing a Board
+
+A board you have laid out once can be kept as an [asset](assets-templates.md) and used again: a tracker layout for your system, a relationship map to start every story with, a set of clocks you always want at hand.
+
+*   **Save as reusable Asset** keeps the board in your Assets, under **Boards**. It is in the board's **⋯** menu, and in the menu you get by right-clicking a board in your list. The Board tab has it too.
+*   **Download** saves the board as a `.pumn` file you can back up or give to someone. Bring one in with **Import from file…** in Assets.
+
+To use a board asset:
+
+*   **Create** a new **Board** as you would any entry. When you have board assets, you are asked whether to start with a **Blank board** or with one of them.
+*   On any open board, **⋯ → From a board Asset…** drops the asset's pieces in the middle of what you are looking at. This is how you bring one onto the Board tab.
+*   In a world's **Assets**, open the board asset and press **Create**. In a story's **Assets**, choose **Create a board from this Asset** in its menu.
+
+Notes, counters, clocks, tracks, log actions, areas and arrows always come along. Characters, locations, documents and their media come along where they exist: a board asset kept in a world keeps its pieces in that world and in its stories. Used somewhere those entries don't exist, their pieces are left out, and an area that was linked to a location stays as a plain area with its name.
+
+In a world's **Assets**, a board asset opens as a board: change it there and the asset is updated. A piece whose entry belongs elsewhere shows as **Not in this World** and stays in the asset.
+
+---
+
 ## Boards and the AI
 
 With the [AI Assistant](ai-assistant.md) extra, the AI reads your boards when it answers, so it knows who is where and how things connect. In its answers it can also [propose changes](ai-proposals.md#proposed-changes) to a board, such as a character now present in an area or a clock moving on. Nothing changes until you apply them.

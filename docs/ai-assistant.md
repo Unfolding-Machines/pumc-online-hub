@@ -44,7 +44,7 @@ Before you can use AI features, you must activate them in the application settin
 *   [What the AI Knows](ai-context.md): the Plot, World and Campaign Scopes, the Rulebook, and books.
 *   [Creating a Story with AI](ai-draft-game.md): Draft with AI, from a description or your books, and Play by the book.
 *   [Writing & Playing with AI](ai-writing.md): Instruct, Elaborate and the AI menu; Build narrative and Interpret; Answer directly; Illustrate, Animate and Read aloud.
-*   [Proposed Changes, Questions & Rerun](ai-proposals.md): the changes the AI offers, the questions it asks, and Show prompt / Rerun.
+*   [Possible Changes, Questions & Rerun](ai-proposals.md): the changes the AI offers, the questions it asks, and Show prompt / Rerun.
 *   [The AI Chat](ai-chat.md): what the chat can and can't do.
 *   [AI Providers](ai-providers.md): getting API keys and choosing models.
 

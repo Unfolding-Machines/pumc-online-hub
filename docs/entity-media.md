@@ -28,7 +28,7 @@ Open the entity and choose **Add media**. The dialog offers what fits that kind 
 *   **Set portrait** (characters) or **Set cover** (locations and documents): Pick the picture that represents the entity.
 *   **Add Image:** Add a picture from your device.
 *   **Sheet from image:** Add a picture as a sheet, for example a scan or a photo of a paper character sheet.
-*   **Sheet from PDF:** Pick a PDF, then the page or pages of the sheet. Several pages can be **combined** into one sheet. See [Character Sheets from PDFs](character-sheets.md).
+*   **Sheet from PDF:** Pick a PDF, then the page or pages of the sheet. Several pages can be **combined** into one sheet, and a fillable form keeps its fields. **Also save as reusable Asset** keeps a blank copy for your next characters. See [Character Sheets from PDFs](character-sheets.md).
 *   **Map from image** and **Map from PDF:** The same, for maps.
 *   **Image from PDF:** Take a page of a PDF as a picture. (Shown for entities that don't offer sheets and maps.)
 *   **Add PDF:** Add a whole PDF, to read it in the PDF Reader, prepare it as a book for the AI, or take sheets and tables from it later.
@@ -50,11 +50,11 @@ Right-click an item in the gallery (or long press it) for its menu. Depending on
 *   **Pin viewer:** Keep it floating on screen while you play (see below).
 *   **Use as sheet**, **Use as map**, **Use as image:** Change its kind. A picture you added as an image becomes a playable sheet, and so on.
 *   **Set as cover:** Make it the entity's main picture.
-*   **Duplicate image:** Make a copy, for example to try something without touching the original.
+*   **Duplicate image** or **Duplicate sheet:** Make a copy, for example to try something without touching the original.
 *   **Save as reusable Asset:** Save it, with everything on it, to add to other entities later. See [Assets & Templates](assets-templates.md#templating-a-whole-character-or-one-sheet).
 *   **Download image** or **Download PDF:** Save it to your device.
 *   **Configure AI use** (PDFs): Prepare the PDF as a book the AI can read. See [Books](ai-context.md#books).
-*   **Delete image** or **Delete PDF.**
+*   **Delete image**, **Delete sheet** or **Delete PDF.**
 
 ### Pinned pictures
 

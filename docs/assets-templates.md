@@ -1,8 +1,8 @@
 # Assets & Templates: Tables, Decks, Characters & Sheets
 
-**Assets** are the things you make once and reuse across your games: random tables, decks of cards, whole characters, locations and documents, and image sheets such as a blank character sheet with its widgets.
+**Assets** are the things you make once and reuse across your games: random tables, decks of cards, whole characters, locations and documents, sheets such as a blank character sheet with its widgets, and boards.
 
-Assets are part of the core app. Decks need the [Decks & Cards](decks-cards.md) extra, and the trackers on an image sheet need [Builder Widgets](builder-widgets.md), but saving and loading assets is free.
+Assets are part of the core app. Decks need the [Decks & Cards](decks-cards.md) extra, and the trackers on a sheet need [Builder Widgets](builder-widgets.md), but saving and loading assets is free.
 
 ---
 
@@ -27,7 +27,8 @@ In a game, the **Assets** button (the widgets icon in the top bar) opens your re
 *   **Random tables**
 *   **Decks of cards**
 *   **Characters, locations and documents** (entity templates)
-*   **Image sheets**, usually character sheets
+*   **Sheets & maps**, usually character sheets
+*   **Boards**, see [Reusing a Board](canvas-boards.md#reusing-a-board)
 
 From there you can create, edit, rename, sort into categories, and delete assets. Each asset can also hold an **Author**, a **Version** and **Instructions**, which is handy when you share it.
 
@@ -36,7 +37,9 @@ From there you can create, edit, rename, sort into categories, and delete assets
 *   **Save asset as file** exports one asset to a file you can back up or give to someone else.
 *   **Load asset file** brings one in.
 
-The files are: `.pumt` for tables (plain `.txt` lists work too), `.pumd` for decks, `.pume` for characters, locations and documents, and `.pumi` for image sheets.
+The files are: `.pumt` for tables (plain `.txt` lists work too), `.pumd` for decks, `.pume` for characters, locations and documents, `.pumi` for a single sheet or map, and `.pumn` for a board.
+
+The two that get mixed up are `.pume` and `.pumi`. A `.pume` is a whole entry: load it where you add a character, location or document. A `.pumi` is one sheet: load it from **Add media** on an entry. If you pick the wrong one, the app tells you which it is and where it loads.
 
 ---
 
@@ -53,25 +56,26 @@ This saves **the entire entry**: its name, tags and description, its journal tab
 
 Use it for a character you want to bring into another game as they are, a ready-made cast member, or a pre-filled location with its map and notes.
 
-### One image sheet (image template)
+### One sheet
 
-This saves **a single image from an entity's media**, with the widgets placed on it: the boxes, counters, tracks and clocks, set up for how the sheet is played. It does not save a character around it.
+This saves **a single sheet from an entity's media**, with the widgets placed on it: the boxes, counters, tracks and clocks, set up for how the sheet is played. It does not save a character around it.
 
-*   **To save one:** in the character's media, open the menu of that sheet and choose **Save as reusable Asset**.
+*   **To save one:** in the character's media, open the menu of that sheet and choose **Save as reusable Asset**. The same button is in the editor's top bar while you set a sheet up.
+*   **To make one from a PDF:** choose **Create** → **Sheet** → **Sheet from PDF** in Assets, with no character needed. See [Character Sheets from PDFs](character-sheets.md).
 *   **To use one:** on any character, choose **Add media** and pick the sheet from your assets. It is added as one more sheet on that character.
 
 Use it for a **blank sheet of your game system**, prepared once with all its fields and widgets, then added to every new character you make. Each character then fills in their own copy.
 
 ### In short
 
-| | Whole character | One image sheet |
+| | Whole character | One sheet |
 |---|---|---|
 | What it holds | The entire entry: notes, journal tabs and media | One sheet or map, with its widgets |
-| Saved from | The entity's menu | The image's menu, in the entity's media |
+| Saved from | The entity's menu | The sheet's menu, in the entity's media |
 | Used with | **Create from asset**, when creating an entity | **Add media**, on an existing entity |
 | Typical use | Reusing a character or place | A blank sheet for your system, reused for every character |
 
-A good habit: prepare your system's sheet once as an **image sheet** asset. When a particular character turns out to be worth keeping, save them as a **whole character**.
+A good habit: prepare your system's sheet once as a **sheet** asset. For a sheet of several separate pages, make it from the PDF in Assets: it is saved as a whole character holding the pages, so they stay together. When a particular character turns out to be worth keeping, save them as a **whole character**.
 
 ---
 

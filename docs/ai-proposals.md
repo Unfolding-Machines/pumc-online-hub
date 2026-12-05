@@ -1,10 +1,10 @@
-# AI Proposed Changes, Questions & Rerun
+# AI Possible Changes, Questions & Rerun
 
 > **Needs the AI Assistant extra.** See [AI Assistant](ai-assistant.md) for how to unlock and set it up.
 
-## Proposed Changes
+## Possible Changes
 
-Sometimes the story settles something that your records don't hold yet: a new character walks in, a piece of lore is worked out, a clock on the board should tick forward. Beside what it writes, the AI can then offer to record it for you. These offers are proposed changes. **Nothing changes until you apply it.**
+Sometimes the story settles something that your records don't hold yet: a new character walks in, a piece of lore is worked out, a clock on the board should tick forward. Beside what it writes, the AI can then offer to record it for you. These offers are possible changes: take the ones you want. **Nothing changes until you apply it.**
 
 They can come with Build narrative, Interpret, Answer directly, Instruct with **Submit right away**, and with chat answers. Most answers come without any. A proposal can be, for example:
 
@@ -14,7 +14,7 @@ They can come with Build narrative, Interpret, Answer directly, Instruct with **
 *   a clock, track or counter set to a new value;
 *   a note, a piece, an arrow, or a character placed on a board, or a character now present in a place.
 
-**In the log**, proposals sit folded under the entry the AI wrote, in one quiet line: **Proposed changes (n)**. Ignoring them costs nothing. Click the line to open it:
+**In the log**, proposals sit folded under the entry the AI wrote, in one quiet line: **Possible changes (n)**. Ignoring them costs nothing. Click the line to open it:
 
 *   **Apply** makes that one change. The line then reads as applied and offers **Undo**.
 *   **Apply all** appears when two or more are waiting. It applies them in order, so a proposal that builds on another (say, a character placed in a location that is also new) finds what it needs.
