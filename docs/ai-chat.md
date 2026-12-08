@@ -6,7 +6,7 @@ The **Chat** tab, with the sparkle icon at the top of the log panel, switches th
 
 The chat reads your story to answer: the recent log, your characters, locations and documents, plot nodes, sheets, the board, and your books. **Sources (n)** under an answer lists what it read. Right-click a message to copy it, or to edit one of yours and ask again.
 
-Use the chat to brainstorm, ask about your world or the rules, plan what comes next, or talk through an idea. From the chat, the AI can also [propose changes](ai-proposals.md#proposed-changes) and ask [clarifying questions](ai-proposals.md#clarifying-questions).
+Use the chat to brainstorm, ask about your world or the rules, plan what comes next, or talk through an idea. From the chat, the AI can also [propose changes](ai-proposals.md#suggested-changes) and ask [clarifying questions](ai-proposals.md#clarifying-questions).
 
 What the chat does **not** do:
 

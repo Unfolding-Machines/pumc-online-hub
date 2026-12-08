@@ -77,4 +77,4 @@ In a world's **Assets**, a board asset opens as a board: change it there and the
 
 ## Boards and the AI
 
-With the [AI Assistant](ai-assistant.md) extra, the AI reads your boards when it answers, so it knows who is where and how things connect. In its answers it can also [propose changes](ai-proposals.md#proposed-changes) to a board, such as a character now present in an area or a clock moving on. Nothing changes until you apply them.
+With the [AI Assistant](ai-assistant.md) extra, the AI reads your boards when it answers, so it knows who is where and how things connect. In its answers it can also [propose changes](ai-proposals.md#suggested-changes) to a board, such as a character now present in an area or a clock moving on. Nothing changes until you apply them.

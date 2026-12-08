@@ -44,7 +44,7 @@ Before you can use AI features, you must activate them in the application settin
 *   [What the AI Knows](ai-context.md): the Plot, World and Campaign Scopes, the Rulebook, and books.
 *   [Creating a Story with AI](ai-draft-game.md): Draft with AI, from a description or your books, and Play by the book.
 *   [Writing & Playing with AI](ai-writing.md): Instruct, Elaborate and the AI menu; Build narrative and Interpret; Answer directly; Illustrate, Animate and Read aloud.
-*   [Possible Changes, Questions & Rerun](ai-proposals.md): the changes the AI offers, the questions it asks, and Show prompt / Rerun.
+*   [Suggested Changes, Questions & Rerun](ai-proposals.md): the changes the AI offers, the questions it asks, and Show prompt / Rerun.
 *   [The AI Chat](ai-chat.md): what the chat can and can't do.
 *   [AI Providers](ai-providers.md): getting API keys and choosing models.
 
@@ -66,9 +66,8 @@ Either indirectly through creating Entities and Plot Nodes, or directly within a
 
 ### Where the Switches Are
 
-*   **Allow AI to propose changes** and **Ask me back:** Settings, under AI. Both are on by default.
+*   **Offer story changes**, **Ask questions during play** and **Interpret button on rolls:** [AI Game Settings](ai-game-settings.md#interaction), on the Behaviour tab. They apply to all your games. Story changes are on by default; questions and the Interpret button are off.
 *   **Video Generation** and **Video Model**, for Animate: Settings, under AI.
-*   **Interpret button on rolls:** Settings, in the log area settings.
 
 ---
 

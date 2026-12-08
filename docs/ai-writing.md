@@ -24,14 +24,14 @@ Enhance, Proofread and Condense work on the text you selected, or on the whole d
     *   **Use mechanics:** The AI reads your Rulebook, stats and sheets and plays by the rules. With this on, the text also tells the mechanical side of what happens.
     *   **Use sources:** The AI looks things up in your books, or in the one book you pick.
     *   **Output depth** and **Context Strategy:** How long the answer is, and how much of the story the AI reads first. They start from your game's settings and apply to this request only.
-    *   **Submit right away:** The text goes straight into the log as an AI entry. Without it, the text lands in the input for you to edit and post yourself.
+    *   **Submit right away:** The text goes straight into the log as an AI entry, which can ask you [questions](ai-proposals.md#clarifying-questions) and [suggest changes](ai-proposals.md#suggested-changes). Without it, the text lands in the input for you to review, and posts as your own entry.
 5.  Confirm. The AI button spins while the AI writes, and you can click it to cancel.
 
 **Who is speaking matters.** Instruct and Elaborate write as the speaker selected in the log input. With the **Gamemaster** as speaker, the AI writes as a gamemaster would: the scene, the world, what other people do. With one of your characters as speaker, it writes from that character's point of view.
 
 Some instructions that work well: "What could happen next?", "How would Tom react to this?", "Open the scene by describing the place: what we see and hear." With **Use mechanics** on, the AI also brings in your game's rules: it may call for a roll, use stats, and check your character sheets. Without it, the text stays purely narrative.
 
-Only Instruct with **Submit right away** creates an AI entry in the log. Such entries can come with [proposed changes](ai-proposals.md#proposed-changes) and can be [rerun](ai-proposals.md#show-prompt-and-rerun). Text you post yourself counts as your own writing.
+Only Instruct with **Submit right away** creates an AI entry in the log. Such entries can come with [suggested changes](ai-proposals.md#suggested-changes) and [questions](ai-proposals.md#clarifying-questions), and can be [rerun](ai-proposals.md#show-prompt-and-rerun). Text you post yourself counts as your own writing.
 
 ### Instruct, Elaborate, Build narrative and Interpret: which one?
 
@@ -43,7 +43,7 @@ Only Instruct with **Submit right away** creates an AI entry in the log. Such en
 
 When you roll an oracle or a plot beat, the latest result in the log gets a **Build narrative** button. Click it and the AI writes how that result plays out in your story, as a new entry right after it.
 
-Dice rolls and table rolls get **Interpret** instead, because the rules matter there. Interpret is in the entry's menu (right-click, or long press on touch screens). If you would rather have it as a button under the roll, turn on **Interpret button on rolls** in the log area settings. Both have a small length toggle beside them, to pick how much the AI writes this time.
+Dice rolls and table rolls get **Interpret** instead, because the rules matter there. Interpret is in the entry's menu (right-click, or long press on touch screens). If you would rather have it as a button under the roll, turn on **Interpret button on rolls** in [AI Game Settings](ai-game-settings.md#interaction), on the Behaviour tab. Both have a small length toggle beside them, to pick how much the AI writes this time.
 
 Both only appear on the latest result that has no AI text after it yet. Once the story moves past a result, they go away. Before it writes, the AI may ask you a [clarifying question](ai-proposals.md#clarifying-questions).
 
