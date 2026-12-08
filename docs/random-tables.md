@@ -19,12 +19,28 @@ Result 3
 ```
 
 ### Weighted Table
+To give some results better odds, start each line with the range of rolls it covers and a pipe (`|`):
+```
+1-10|No way!
+11-50|No
+51-90|Yes
+91-100|Extreme yes!
+```
+Here *No way!* and *Extreme yes!* each come up 10% of the time, *No* and *Yes* 40%. Each range starts one above where the previous one ends, so a table that lists shares, such as 40, 20, 20, 10 and 10, becomes 1-40, 41-60, 61-80, 81-90 and 91-100. `00` counts as 100, so `91-00` works too.
+
+**Shorter form:** the app only reads the top of each range, so you can write just that number. This table rolls exactly like the one above:
 ```
 10|No way!
 50|No
 90|Yes
 100|Extreme yes!
 ```
+Many tables you import are written this way. The numbers keep adding up down the table, so they aren't each line's share, and two lines with the same number can't both come up.
+
+**Which roll picks the line:**
+- With the dice formula left empty, the table rolls from 1 up to its highest number.
+- With a dice formula, its total picks the line. For 2d6, the ranges run from 2 to 12, such as `2-4|…` up to `11-12|…`.
+- A roll above the highest number gives the last line.
 
 ### Nested Table
 ```
@@ -33,10 +49,10 @@ Roll in Weapons table: {{Weapons}} and in Armors table {{Armors}}
 
 ### Weighted & Nested Table
 ```
-10|No way! also {{Side effect}}
-50|No
-90|Yes
-100|Extreme yes! also {{Side effect}}
+1-10|No way! also {{Side effect}}
+11-50|No
+51-90|Yes
+91-100|Extreme yes! also {{Side effect}}
 ```
 
 ## Copying Tables from a PDF with AI (Extract from PDF)
