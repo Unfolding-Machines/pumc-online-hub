@@ -81,6 +81,24 @@ While the integration is on, an anvil icon sits at the top of the game screen. H
 
 ---
 
+## Servers with a Private Certificate
+
+If your Foundry server uses HTTPS with a certificate from your own certificate authority, for example a reverse proxy on your home network, this computer has to trust that authority. Your browser may already trust it while PUM Companion doesn't.
+
+- **Windows:** add your root certificate to **Trusted Root Certification Authorities**.
+- **macOS:** add your root certificate in **Keychain Access** and set it to **Always Trust**.
+- **Linux (Flatpak):** keep your root certificate (a `.pem` or `.crt` file) in your home folder and run once:
+
+    ```bash
+    flatpak override --user --env=SSL_CERT_FILE=/home/<you>/my-root-ca.pem com.jeansenvaars.pum
+    ```
+
+- **Linux (other versions):** add your root certificate to the system's trusted certificates, or start PUM Companion with `SSL_CERT_FILE` set to its path.
+
+Then restart PUM Companion and press **Connect**.
+
+---
+
 ## Card Pictures
 
 Switch on **Show cards as pictures** to see each card exactly as Foundry draws it, with its fonts, colors and dice icons, instead of as text.
@@ -176,6 +194,7 @@ Nothing from Foundry reaches your log while the **Integrations** tab is open, so
 | **Server found, but no world is running** | Launch your world in Foundry, then press **Connect**. |
 | **This world has no user with that name** | Check the **User** field against Foundry's User Management. |
 | **Wrong password** | Check the password of the PUM Companion user in Foundry. |
+| **This computer doesn't trust the server's certificate** | Your server uses its own certificate authority. See [Servers with a Private Certificate](#servers-with-a-private-certificate). |
 | **Connected, module off** | Enable **PUM Companion Bridge** in **Manage Modules**. |
 | Rolls arrive, but other cards don't | Make sure **PUM Companion Bridge** is enabled in your world. |
 | A roll didn't arrive | Rolls made while the **Integrations** tab is open, or before connecting, aren't sent to the log. |
