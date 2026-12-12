@@ -24,7 +24,7 @@ Widgets are small interactive pieces you place on your sheets, maps, boards and 
 
 ### With Builder Widgets
 
-*   **Named numbers:** Give a Number a **Variable name** (such as `str`), so Log actions can use it in their rolls.
+*   **Named numbers:** Give a Number a **Variable name** (such as `str`), then write `::str::` to use its current value: in Log actions, in rolls and text you post to the log, and in random tables, in the dice formula or in a result. The value comes from the speaker's sheets, the cover first, then from the Gamemaster's. With **Show roll details** on, the roll notes which values it read and whose they were.
 *   **Check tracker** with several boxes: a row of boxes to check one by one, for wounds, uses per day, or stress.
 *   **Choice marker:** A set of options of which only one is marked at a time, like a radio button: a stance, a condition, a level.
 *   **Progress track:** A bar of steps that you fill as something advances: a journey, a project, an investigation.

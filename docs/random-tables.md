@@ -45,9 +45,19 @@ Many tables you import are written this way. The numbers keep adding up down the
 ### Modifiers in the Dice Formula
 A dice formula can add a value that changes from roll to roll. Write it as a name between double colons, such as `2d6+::charisma::`.
 
-- If the speaker's sheet, or the Gamemaster's, has a counter with that name, the roll uses its value.
+- If the speaker's sheet, or the Gamemaster's, has a Number with that **Variable name**, the roll uses its current value (see [Builder Widgets](builder-widgets.md)).
 - Otherwise the app asks before rolling, with a counter for each value, starting at 0. **Roll** uses what you set; closing the window any other way cancels the roll.
 - Rolling the same table several times at once, such as `3d{{Reactions}}`, asks only once.
+
+A result can show a sheet value in its text too, such as `You earn ::coins:: coins`.
+
+### Show the Roll in a Result
+Write `::result::` in an entry to show the roll that picked it:
+```
+1-50|You find {{Treasure}} (rolled ::result::)
+51-100|You find {{Supplies}} (rolled ::result::)
+```
+`result` always means the table's own roll, so a sheet value can't be named `result`.
 
 ### Nested Table
 ```

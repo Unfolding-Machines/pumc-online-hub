@@ -17,6 +17,9 @@ You can roll dice in three ways:
 - **Parentheses:** For complex combinations.
 - **Drop/Keep:** `3d20 kh2` (keep 2 highest), `4d6 -L2` (drop 2 lowest)
 
+## Values from a Sheet
+A formula can read a number from a character sheet: write its **Variable name** between double colons, such as `;;1d20+::str::;;`. The roll uses the current value from the speaker's sheets, or else the Gamemaster's. See Named numbers in [Builder Widgets](builder-widgets.md).
+
 ## Exploding & Compounding Dice
 - **Exploding:** `4d6!` (reroll max results)
 - **Custom Explode:** `4d6!5` (explode on 5), `4d6 !>=4` (explode on 4+)
