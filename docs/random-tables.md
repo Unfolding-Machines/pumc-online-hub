@@ -40,7 +40,14 @@ Many tables you import are written this way. The numbers keep adding up down the
 **Which roll picks the line:**
 - With the dice formula left empty, the table rolls from 1 up to its highest number.
 - With a dice formula, its total picks the line. For 2d6, the ranges run from 2 to 12, such as `2-4|…` up to `11-12|…`.
-- A roll above the highest number gives the last line.
+- A roll above the highest number gives the last line, and one below 1 gives the first.
+
+### Modifiers in the Dice Formula
+A dice formula can add a value that changes from roll to roll. Write it as a name between double colons, such as `2d6+::charisma::`.
+
+- If the speaker's sheet, or the Gamemaster's, has a counter with that name, the roll uses its value.
+- Otherwise the app asks before rolling, with a counter for each value, starting at 0. **Roll** uses what you set; closing the window any other way cancels the roll.
+- Rolling the same table several times at once, such as `3d{{Reactions}}`, asks only once.
 
 ### Nested Table
 ```
@@ -65,12 +72,12 @@ Many rulebooks and supplements are full of random tables. Instead of typing them
 
 1.  Open your random tables, where you create new ones, and choose **Extract from PDF**.
 2.  **Choose a PDF**: one already in your game, or **Browse file…** for one on your device.
-3.  Pick the page with the tables. You can take up to four pages in a row, for tables that run over a page break.
-4.  The AI reads the pages and lists the tables it copied. Click one to check it.
+3.  Pick the page with the tables. You can take up to four pages in a row, for tables that run over a page break: set **Number of pages**, and the page number above the preview shows the range taken.
+4.  The AI reads the pages and lists the tables it copied. Click one to check it. Use the trash icon to discard a table you don't want (the undo icon brings it back), or **Discard all**. Discarded tables are removed when you close the list.
 
-**From the PDF Reader:** while reading a PDF, go to the page with the tables and choose **Extract tables** in the toolbar. The same steps follow, starting from that page.
+**From the PDF Reader:** while reading a PDF, go to the page with the tables and choose **Extract tables** in the toolbar. The same steps follow, starting from that page. In a two-page layout, both pages showing are taken.
 
-Each table gets its name from the page (or the PDF's name, if it has none) and keeps its dice, so a table printed for 2d6 rolls as 2d6. Its description records where it came from, such as "From *Book*, p. 42". The new tables belong to this story; in World building, to the world. You can move them to your global assets later (see [Assets & Templates](assets-templates.md)).
+Each table gets its name from the page (or the PDF's name, if it has none) and keeps its dice, so a table printed for 2d6 rolls as 2d6. When the book adds a value to the roll, the table may keep it as a modifier, such as `2d6+::charisma::` (see [Modifiers in the Dice Formula](#modifiers-in-the-dice-formula)); if it doesn't, you can add one in the dice formula yourself. Its description records where it came from, such as "From *Book*, p. 42". The new tables belong to this story; in World building, to the world. You can move them to your global assets later (see [Assets & Templates](assets-templates.md)).
 
 If a page holds no tables, the app says so and nothing is added. The AI is careful, but check a long or oddly laid out table once before you rely on it.
 

@@ -180,6 +180,31 @@ If your pack **only contains variants** (no core dice set):
 
 **For d10x10 (percentile):** The UI automatically displays it as "d100" to users.
 
+## Two-Color Dice Without Textures
+
+You can color a die without drawing any textures. Point `map` at one of the app's built-in number masks and give the die two colors:
+
+- **`color`**: the die's body
+- **`inkColor`**: its numbers
+
+```json
+{
+  "position": 5,
+  "model": "Models/d20_low.glb",
+  "map": ["MasksWhiteOnBlack/D20_512.jpg"],
+  "normalMap": ["ErodedWhiteMarble/d20_Normal_512.jpg"],
+  "color": "#F1752F",
+  "inkColor": "#F5F5F0",
+  "metalness": 0,
+  "roughness": 0.45,
+  ...
+}
+```
+
+The masks are in `MasksWhiteOnBlack/`: `D4_512.jpg`, `D6_512.jpg`, `D8_512.jpg`, `D10_0_512.jpg` (d10), `D10_00_512.jpg` (d100 tens), `D12_512.jpg`, `D20_512.jpg` and `D6F_512_b.png` (FATE). The matching `normalMap` files in `ErodedWhiteMarble/` engrave the numbers. Use the faces from the built-in packs, since the masks are laid out for the built-in models.
+
+Your own textures work too: anything white takes the `inkColor`, anything black takes the `color`, and greys blend between them. Without `inkColor`, `color` tints the whole texture as before.
+
 ## Quick Examples
 
 ### Full Pack (Reskinned Core + Variants)

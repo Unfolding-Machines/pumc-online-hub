@@ -51,7 +51,7 @@ Picking several characters at once is the quick way to give a whole party the sa
 ## Picking the Pages
 
 *   **The page:** Move to the page with the arrows or the slider. Sheets are often near the end of a rulebook.
-*   **Take next pages:** How many pages to take, starting from the one shown. Use it for a sheet that spans several pages.
+*   **Number of pages:** How many pages to take, starting from the one shown. The page number above the preview shows the range taken. Use it for a sheet that spans several pages.
 *   **Combine pages:** Joins the pages into one tall sheet. Leave it off to keep one sheet per page, which is easier to read and to play.
 *   **Parse form-fillable PDF:** When the PDF is a fillable form, its text fields and checkboxes arrive on the sheet ready to fill in, each in its place. The number shows how many were found.
 *   **Also save as reusable Asset:** Shown when you add a sheet or a map to an entity. It keeps a blank copy for your next characters. It turns on by itself for a fillable form that is still empty.
